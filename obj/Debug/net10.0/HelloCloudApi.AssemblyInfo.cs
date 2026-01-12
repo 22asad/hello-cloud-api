@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HelloCloudApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+865c1ecc9145e8212cfd48800198389b60ba5f3b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e0891364a0b276eee61e79ce71dae9a7dd0d5808")]
 [assembly: System.Reflection.AssemblyProductAttribute("HelloCloudApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HelloCloudApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
