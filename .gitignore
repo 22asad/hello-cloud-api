@@ -1,0 +1,9 @@
+# .NET build artifacts
+bin/
+obj/
+
+# User-specific files
+.vscode/
+
+# OS files
+.DS_Store
